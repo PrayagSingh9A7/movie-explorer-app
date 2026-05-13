@@ -50,7 +50,7 @@
       debugDocumentVersioning = "YES"
       debugServiceExtension = "internal"
       allowLocationSimulation = "YES">
-      <BuildableProductRunnable
+      <BuildablemovieRunnable
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
@@ -59,7 +59,7 @@
             BlueprintName = "MovieExplorerApp"
             ReferencedContainer = "container:MovieExplorerApp.xcodeproj">
          </BuildableReference>
-      </BuildableProductRunnable>
+      </BuildablemovieRunnable>
    </LaunchAction>
    <ProfileAction
       buildConfiguration = "Release"
@@ -67,7 +67,7 @@
       savedToolIdentifier = ""
       useCustomWorkingDirectory = "NO"
       debugDocumentVersioning = "YES">
-      <BuildableProductRunnable
+      <BuildablemovieRunnable
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
@@ -76,7 +76,7 @@
             BlueprintName = "MovieExplorerApp"
             ReferencedContainer = "container:MovieExplorerApp.xcodeproj">
          </BuildableReference>
-      </BuildableProductRunnable>
+      </BuildablemovieRunnable>
    </ProfileAction>
    <AnalyzeAction
       buildConfiguration = "Debug">
